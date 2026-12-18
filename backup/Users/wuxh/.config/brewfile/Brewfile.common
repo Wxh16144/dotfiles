@@ -112,10 +112,18 @@ brew zstd
 tap homebrew/cask
 cask chromium
 cask claude-code
+cask dingtalk
+cask feishu
 cask hammerspoon
 cask keycastr
 cask localsend
 cask ngrok
+cask qqmusic
+cask shapr3d
+cask ths
+cask videofusion
+cask wechat
+cask windows-app
 
 tap homebrew/bundle
 
@@ -147,15 +155,7 @@ appstore 1552555103 AutoSwitchInput Lite (1.5.1)
 appstore 1630034110 Bob (1.22.0)
 appstore 1565629813 FastZip (2.0.7)
 appstore 1494023538 Plash (2.17.4)
-appstore 451108668 QQ (7.0.2)
-appstore 595615424 QQMusic (11.11.1)
 appstore 1555600758 ScriptWidget (26.6)
 appstore 932747118 Shadowrocket (2.2.87)
-appstore 1091675654 Shapr3D (26.202.0)
-appstore 946399090 Telegram Lite (6.8.2)
-appstore 1529999940 VideoFusion-macOS (10.6.0)
-appstore 836500024 WeChat (4.1.15)
-appstore 1295203466 Windows App (11.4.1)
 appstore 497799835 Xcode (26.1.1)
-appstore 1247341465 同花顺 (5.3.5)
 appstore 461703208 高德地图 (0.6.2)
