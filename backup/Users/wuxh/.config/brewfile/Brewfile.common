@@ -112,6 +112,7 @@ brew zstd
 tap homebrew/cask
 cask chromium
 cask claude-code
+cask copilot-cli
 cask dingtalk
 cask feishu
 cask hammerspoon
