@@ -1,0 +1,5 @@
+# Mac mini 专用
+# 共用包在 Brewfile.common；新的 `brew install` 默认写入 common，本文件只放 mini 独有的包
+main Brewfile.common
+
+# mini 独有包写在这里

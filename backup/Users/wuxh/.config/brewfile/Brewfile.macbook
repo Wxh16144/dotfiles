@@ -1,0 +1,6 @@
+# MacBook 专用
+# 共用包在 Brewfile.common；新的 `brew install` 默认写入 common，本文件只放 MacBook 独有的包
+main Brewfile.common
+
+# MacBook 独有包
+cask jordanbaird-ice
