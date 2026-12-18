@@ -7,7 +7,7 @@
 # [[ -d dir  ]] : True if file exists and is a directory. (Directory)
 
 # <<<<<<<<<<<<<<<<<<<<<< ENV Variable <<<<<<<<<<<<<<<<<<<<<<
-[[ -s "$ZSH_CUSTOM/custom_env.zsh" ]] && source "$ZSH_CUSTOM/custom_env.zsh"
+# 公开环境定义在 ~/.zshenv 中通过 custom_env.zsh 加载
 
 # If you come from bash you might have to change your $PATH.
 export PATH=$HOME/bin:/usr/local/bin:$PATH
@@ -23,9 +23,6 @@ export PATH=$HOME/bin:/usr/local/bin:$PATH
 export PNPM_HOME="$HOME/Library/pnpm"
 export PATH="$PNPM_HOME:$PATH"
 # pnpm end
-
-# .cargo
-[[ -s "$HOME/.cargo/env" ]] && source "$HOME/.cargo/env"
 
 [[ -s "${HOME}/.iterm2_shell_integration.zsh" ]] && source "${HOME}/.iterm2_shell_integration.zsh"
 
@@ -208,9 +205,7 @@ alias path=paths
 
 autoload -Uz compinit && compinit
 
-[[ -s "$ZSH_CUSTOM/env_groups.zsh" ]] && source "$ZSH_CUSTOM/env_groups.zsh"
-# load custom alias (Ensure at the end)
-[[ -s "$ZSH_CUSTOM/custom_alias.zsh" ]] && source "$ZSH_CUSTOM/custom_alias.zsh"
+# env_groups.zsh / custom_alias.zsh 由 oh-my-zsh 自动加载；custom_env 已在 .zshenv 中先行加载
 # Fig post block. Keep at the bottom of this file.
 [[ -f "$HOME/.fig/shell/zshrc.post.zsh" ]] && builtin source "$HOME/.fig/shell/zshrc.post.zsh"
 

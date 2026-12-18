@@ -1,3 +1,9 @@
+# 可被 .zshenv 和 oh-my-zsh 同时 source，保证只执行一次
+if [[ -n "${__CUSTOM_ENV_LOADED:-}" ]]; then
+  return
+fi
+typeset -g __CUSTOM_ENV_LOADED=1
+
 # https://stackoverflow.com/a/65142525
 export VISUAL=$ZSH_CUSTOM/shells/code-wait.sh
 export EDITOR=$ZSH_CUSTOM/shells/code-wait.sh
@@ -203,5 +209,8 @@ function __internal_ensure_symlink() {
 # ==================================================================
 # =========================== BOOTSTRAP =============================
 # ==================================================================
-__internal_ensure_dir
-__internal_ensure_symlink
+# 只在交互 shell 执行（.zshenv 中 `[[ -o interactive ]]` 可用）
+if [[ -o interactive ]]; then
+  __internal_ensure_dir
+  __internal_ensure_symlink
+fi
