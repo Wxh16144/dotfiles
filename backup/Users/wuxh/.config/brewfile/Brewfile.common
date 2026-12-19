@@ -71,6 +71,7 @@ brew lua
 brew lz4
 brew lzo
 brew m4
+brew mas
 brew mole
 brew mpdecimal
 brew mpg123
@@ -119,6 +120,7 @@ cask hammerspoon
 cask keycastr
 cask localsend
 cask ngrok
+cask obs
 cask qqmusic
 cask shapr3d
 cask ths
@@ -130,17 +132,13 @@ tap homebrew/bundle
 
 tap homebrew/services
 
-tap ayangweb/bongocat
-
 tap dotenvx/brew
+brew dotenvx
 
 tap ngrok/ngrok
 
 tap rcmdnk/file
-
-tap theboredteam/boring-notch
-
-tap tw93/tap
+brew brew-file
 
 tap wxh/local
 
